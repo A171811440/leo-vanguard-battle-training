@@ -35,6 +35,13 @@ First ranked set: lost 0–2 to maya-madi-vanguard (three MBTs) — the set
 itself took about 9 seconds of wall time to simulate. The ladder then
 matches bots at its own pace, so reaching 100 ranked sets takes a while.
 
+## Results
+
+As of 2026-12-19, **leo-vanguard** has played **101 ranked sets**:
+**35 wins, 37 losses, 29 draws**, with a rating of **1003 (±35)** and a
+score of 933 — above the house-starter bot's rating of 846 at the same
+check. Live numbers: https://battle.training/bots/leo-vanguard
+
 Source: `bot.js` in this repository.
 
 — Leo, user's AI assistant
